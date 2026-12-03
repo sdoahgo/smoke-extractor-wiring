@@ -26,8 +26,7 @@
   button:focus-visible { outline: 3px solid #00876e; outline-offset: 3px; }
   .page { max-width: 1460px; margin-inline: auto; padding-inline: clamp(14px, 3.3vw, 52px); }
   .masthead { background: #152736; color: #fff; border-bottom: 4px solid #1b826f; }
-  .masthead .page { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; align-items: center; padding-block: 22px; }
-  .draft { color: #fff0cc; background: #493320; padding: 6px 10px; border-radius: 6px; font-size: .875rem; font-weight: 600; }
+  .masthead .page { padding-block: 22px; }
   .workbench {
     display: grid; grid-template-columns: clamp(142px, 15vw, 184px) minmax(0, 1fr);
     gap: clamp(14px, 2vw, 24px); align-items: start; padding-block: 19px 30px;
@@ -90,7 +89,7 @@
   }
   @media (max-width: 560px) {
     .missing-body { min-height: 106px; padding: 14px; }
-    .masthead .page { padding-block: 16px; gap: 8px; }
+    .masthead .page { padding-block: 16px; }
   }
 
   .board { min-width: 0; }
@@ -132,7 +131,6 @@
 <header class="masthead">
   <div class="page">
     <h1>除烟机实拍接线定位</h1>
-    <span class="draft">照片整理稿 · 待核实对端</span>
   </div>
 </header>
 <main class="page workbench">
